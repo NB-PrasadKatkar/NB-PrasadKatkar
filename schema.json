@@ -1,0 +1,11 @@
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Example Co Website",
+  "url": "https://NB-PrasadKatkar.github.io/YOUR_REPO",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://NB-PrasadKatkar.github.io/YOUR_REPO/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Example: JSON-LD on GitHub Pages</title>
+
+  <!-- Embedded JSON-LD (recommended for SEO / rich results) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Example Co",
+    "url": "https://YOUR_USERNAME.github.io/YOUR_REPO",
+    "logo": "https://YOUR_USERNAME.github.io/YOUR_REPO/images/logo.png",
+    "sameAs": [
+      "https://twitter.com/yourhandle",
+      "https://www.linkedin.com/company/example"
+    ],
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "telephone": "+1-555-555-5555",
+      "contactType": "customer service",
+      "areaServed": "US"
+    }
+  }
+  </script>
+</head>
+<body>
+  <h1>JSON-LD on GitHub Pages</h1>
+  <p>This page contains an embedded JSON-LD Organization schema for testing and indexing.</p>
+  <p>Replace YOUR_USERNAME and YOUR_REPO with your GitHub values; update the content to match your organization/person/product.</p>
+
+  <hr/>
+  <p>Standalone schema file is available at <a href="/schema.json">/schema.json</a> (if present in repo).</p>
+</body>
+</html>
